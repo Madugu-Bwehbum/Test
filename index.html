@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <!-- <script src="test.js"></script> -->
+</head>
+
+<body class="mx-20 my-20">
+
+    <p>Hello World</p>
+    <img src="/images/1890c23a5c4be2c9fe0aeb9b95964badb0b5755c.jpg" alt="img" title=" image">
+
+    <script>
+
+        const title = document.querySelector('title');
+        title.textContent = 'Dom Prat'
+
+        const image = document.querySelector('img');
+        const paragraph = document.querySelector('p');
+
+        image.src = 'images/travelimg.jpeg';
+        image.alt = 'travel image description';
+        image.title = 'Travel img'
+        image.style.width = '400px';
+        image.style.height = 'auto';
+
+
+        paragraph.innerText = 'Welcome to Javascript';
+        paragraph.style.color = 'Blue';
+        paragraph.style.fontSize = '40px'
+        paragraph.style.fontStyle = 'italic';
+
+    </script>
+</body>
+
+</html>
